@@ -1,0 +1,91 @@
+{
+  "analysis_unit": "test sample",
+  "comparison": "observed versus shuffled reconstruction correlation within each head and condition",
+  "p_value_adjustment": "none",
+  "comparisons": [
+    {
+      "condition": "Euclidean",
+      "head": 1,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.4577982196158589,
+      "mean_shuffled": 0.3958743095938842,
+      "mean_difference": 0.061923910021974726,
+      "median_difference": 0.02807017543859658,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 1086792.0,
+      "p_value": 5.016033520537665e-27
+    },
+    {
+      "condition": "Euclidean",
+      "head": 2,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.7967137356745116,
+      "mean_shuffled": 0.5726664528033402,
+      "mean_difference": 0.22404728287117157,
+      "median_difference": 0.17024814657626397,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 285815.5,
+      "p_value": 2.1329783292555534e-254
+    },
+    {
+      "condition": "Manhattan",
+      "head": 1,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.4531324678265681,
+      "mean_shuffled": 0.42438886305188,
+      "mean_difference": 0.02874360477468808,
+      "median_difference": 0.0001627814244178627,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 1337686.5,
+      "p_value": 2.1318866637009987e-05
+    },
+    {
+      "condition": "Manhattan",
+      "head": 2,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.7812542777496271,
+      "mean_shuffled": 0.5963991100360598,
+      "mean_difference": 0.18485516771356728,
+      "median_difference": 0.1295354240481375,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 396554.5,
+      "p_value": 5.803911721408196e-212
+    },
+    {
+      "condition": "Geodesic",
+      "head": 1,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.4636118934546959,
+      "mean_shuffled": 0.39744637403473365,
+      "mean_difference": 0.06616551941996227,
+      "median_difference": 0.03476582722571109,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 1052667.5,
+      "p_value": 5.890293493948233e-33
+    },
+    {
+      "condition": "Geodesic",
+      "head": 2,
+      "paired": true,
+      "n_samples": 2613,
+      "difference_definition": "observed - shuffled",
+      "mean_observed": 0.8154140691882089,
+      "mean_shuffled": 0.5896305366743045,
+      "mean_difference": 0.2257835325139044,
+      "median_difference": 0.1662996690962224,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired test samples",
+      "test_statistic": 209878.0,
+      "p_value": 4.075722141781282e-289
+    }
+  ]
+}

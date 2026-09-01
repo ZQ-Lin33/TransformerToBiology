@@ -1,0 +1,70 @@
+{
+  "analysis_unit": "sample",
+  "categories": {
+    "Cat0": {
+      "mean": 0.6866054795547769,
+      "median": 0.6941669637672825,
+      "std": 0.1315745058219601,
+      "sem": 0.0005809043108596851
+    },
+    "Cat1": {
+      "mean": 0.34425160817722905,
+      "median": 0.2881569349753278,
+      "std": 0.24811084127996738,
+      "sem": 0.0010954147718068097
+    },
+    "Cat2": {
+      "mean": 0.4351840914578432,
+      "median": 0.4579083607748916,
+      "std": 0.24902437698170518,
+      "sem": 0.001099448051840419
+    },
+    "Original Cat0": {
+      "mean": 0.696486117240917,
+      "median": 0.7066761597696567,
+      "std": 0.12476412406962427,
+      "sem": 0.000550836326991402
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "Cat0_vs_Cat1",
+      "paired": true,
+      "n_pairs": 51302,
+      "difference_definition": "Cat0 - Cat1",
+      "mean_difference": 0.3423538713775478,
+      "median_difference": 0.3707833211386198,
+      "std_difference": 0.27558478633122696,
+      "sem_difference": 0.0012167128380005349,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired samplewise cross-correlation",
+      "test_statistic": 34593677.0,
+      "p_value": 0.0
+    },
+    {
+      "comparison": "Cat0_vs_Cat2",
+      "paired": true,
+      "n_pairs": 51302,
+      "difference_definition": "Cat0 - Cat2",
+      "mean_difference": 0.2514213880969336,
+      "median_difference": 0.18466425787462812,
+      "std_difference": 0.26919793037449924,
+      "sem_difference": 0.0011885147297505721,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired samplewise cross-correlation",
+      "test_statistic": 92184550.0,
+      "p_value": 0.0
+    },
+    {
+      "comparison": "Cat0_vs_Original Cat0",
+      "paired": true,
+      "n_pairs": 51302,
+      "difference_definition": "Cat0 - Original Cat0",
+      "mean_difference": -0.009880637686140262,
+      "median_difference": -0.003968488063840925,
+      "std_difference": 0.06778105875012766,
+      "sem_difference": 0.00029925485166451657,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired samplewise cross-correlation",
+      "test_statistic": 557776678.0,
+      "p_value": 1.9892347174638955e-183
+    }
+  ]
+}

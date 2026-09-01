@@ -1,0 +1,18 @@
+name: t2b
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ipython
+  - spyder-kernels
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - networkx
+  - tqdm
+  - pip:
+      - einops==0.8.2

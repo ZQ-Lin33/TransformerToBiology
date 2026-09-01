@@ -1,0 +1,61 @@
+{
+  "analysis_unit": "participant; each value is the mean over all valid eye samples",
+  "categories": {
+    "Model": {
+      "mean": 4.6983727647984725,
+      "median": 4.7942125181061614,
+      "std": 0.5135055637489633
+    },
+    "Human": {
+      "mean": 5.405208659114531,
+      "median": 5.422020878310459,
+      "std": 1.0859184834941198
+    },
+    "Random": {
+      "mean": 6.199997459796586,
+      "median": 6.285646321618641,
+      "std": 1.2992331677387785
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "Model_vs_Human",
+      "paired": true,
+      "n_pairs": 10,
+      "n_nonzero_differences": 10,
+      "difference_definition": "Model - Human",
+      "mean_difference": -0.7068358943160594,
+      "median_difference": -0.5731321629140762,
+      "std_difference": 0.7114044825651858,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired participant mean gaze distance",
+      "test_statistic": 3.0,
+      "p_value": 0.009765625
+    },
+    {
+      "comparison": "Model_vs_Random",
+      "paired": true,
+      "n_pairs": 10,
+      "n_nonzero_differences": 10,
+      "difference_definition": "Model - Random",
+      "mean_difference": -1.5016246949981145,
+      "median_difference": -1.3893608116899832,
+      "std_difference": 0.8481438004910823,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired participant mean gaze distance",
+      "test_statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    {
+      "comparison": "Human_vs_Random",
+      "paired": true,
+      "n_pairs": 10,
+      "n_nonzero_differences": 10,
+      "difference_definition": "Human - Random",
+      "mean_difference": -0.794788800682055,
+      "median_difference": -0.6323273237916636,
+      "std_difference": 0.8097928175601533,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired participant mean gaze distance",
+      "test_statistic": 3.0,
+      "p_value": 0.009765625
+    }
+  ]
+}

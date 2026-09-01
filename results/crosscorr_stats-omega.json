@@ -1,0 +1,51 @@
+{
+  "analysis_unit": "sample",
+  "categories": {
+    "Cat0": {
+      "mean": 0.6425740440151424,
+      "median": 0.6486431211902601,
+      "std": 0.13176010046508138,
+      "sem": 0.0008644886831908059
+    },
+    "Cat1": {
+      "mean": 0.35422493914890946,
+      "median": 0.3363711410363792,
+      "std": 0.20142394354736096,
+      "sem": 0.0013215587959156444
+    },
+    "Cat2": {
+      "mean": 0.4176412722986632,
+      "median": 0.4266780871279278,
+      "std": 0.20402031421188702,
+      "sem": 0.0013385937939835626
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "Cat0_vs_Cat1",
+      "paired": true,
+      "n_pairs": 23230,
+      "difference_definition": "Cat0 - Cat1",
+      "mean_difference": 0.28834910486623283,
+      "median_difference": 0.277394280410838,
+      "std_difference": 0.23761721096342422,
+      "sem_difference": 0.0015590257527443338,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired samplewise cross-correlation",
+      "test_statistic": 6934902.0,
+      "p_value": 0.0
+    },
+    {
+      "comparison": "Cat0_vs_Cat2",
+      "paired": true,
+      "n_pairs": 23230,
+      "difference_definition": "Cat0 - Cat2",
+      "mean_difference": 0.22493277171647913,
+      "median_difference": 0.1766690641682341,
+      "std_difference": 0.2315813223257574,
+      "sem_difference": 0.0015194237988763206,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired samplewise cross-correlation",
+      "test_statistic": 15565844.0,
+      "p_value": 0.0
+    }
+  ]
+}

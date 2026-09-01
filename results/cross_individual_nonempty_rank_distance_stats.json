@@ -1,0 +1,112 @@
+{
+  "analysis_unit": "session",
+  "tile_set": "nonempty tiles only",
+  "correlation_definition": "For each session, the Spearman correlation between high-to-low attention rank and its rank-wise mean gaze-distance curve across samples, using only ranks supported by more than 10% of all samples; higher values indicate closer gaze for higher predicted attention.",
+  "shuffle_definition": "Within each sample, the nonempty-tile prediction ranks are randomly permuted before computing the rank-ordered gaze-distance vector.",
+  "correlation_matrix": [
+    [
+      0.8939898989898992,
+      0.9796491188062743
+    ],
+    [
+      0.5782142857142858,
+      0.8708387018308004
+    ],
+    [
+      0.8261760461760463,
+      0.9533862391632366
+    ],
+    [
+      0.5699747474747475,
+      0.8707189795864074
+    ]
+  ],
+  "correlation_matrix_rows": [
+    "omega model",
+    "omega model shuffle",
+    "detron model",
+    "detron model shuffle"
+  ],
+  "correlation_matrix_columns": [
+    "omega data",
+    "detron data"
+  ],
+  "p_value_matrix": [
+    [
+      1.0,
+      9.61920060609359e-08,
+      0.008690845051262676,
+      6.23421737656333e-05
+    ],
+    [
+      9.61920060609359e-08,
+      1.0,
+      4.650395086620351e-08,
+      9.647209692759774e-05
+    ],
+    [
+      0.008690845051262676,
+      4.650395086620351e-08,
+      1.0,
+      4.4858546108420595e-07
+    ],
+    [
+      6.23421737656333e-05,
+      9.647209692759774e-05,
+      4.4858546108420595e-07,
+      1.0
+    ]
+  ],
+  "p_value_matrix_labels": [
+    "omega_model_on_omega_data",
+    "omega_model_on_detron_data",
+    "detron_model_on_omega_data",
+    "detron_model_on_detron_data"
+  ],
+  "statistical_test": "Two-sided Mann-Whitney U test on the session-wise Spearman correlation distributions; p values are uncorrected for the six pairwise comparisons.",
+  "model_vs_corresponding_shuffle_statistics": [
+    {
+      "condition": "omega_model_on_omega_data",
+      "n_sessions": 20,
+      "mean_model_correlation": 0.8939898989898992,
+      "mean_shuffle_correlation": 0.5782142857142858,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired session-wise Spearman correlations",
+      "test_statistic": 0.0,
+      "p_value": 1.9073486328125e-06
+    },
+    {
+      "condition": "omega_model_on_detron_data",
+      "n_sessions": 21,
+      "mean_model_correlation": 0.9796491188062743,
+      "mean_shuffle_correlation": 0.8708387018308004,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired session-wise Spearman correlations",
+      "test_statistic": 0.0,
+      "p_value": 9.5367431640625e-07
+    },
+    {
+      "condition": "detron_model_on_omega_data",
+      "n_sessions": 20,
+      "mean_model_correlation": 0.8261760461760463,
+      "mean_shuffle_correlation": 0.5699747474747475,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired session-wise Spearman correlations",
+      "test_statistic": 0.0,
+      "p_value": 1.9073486328125e-06
+    },
+    {
+      "condition": "detron_model_on_detron_data",
+      "n_sessions": 21,
+      "mean_model_correlation": 0.9533862391632366,
+      "mean_shuffle_correlation": 0.8707189795864074,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired session-wise Spearman correlations",
+      "test_statistic": 0.0,
+      "p_value": 9.5367431640625e-07
+    }
+  ],
+  "p_value_underflow_note": "A stored p value of 0.0 indicates numerical underflow in double precision (p < approximately 5e-324), not a mathematical p value of zero.",
+  "source_paths": {
+    "omega_model_on_omega_data": "d:\\transformertobiology_git\\data\\intermediate_data\\results_omega_140sess_2layers_focalloss_48d2h_noEmbLN_0768b_fn.pkl",
+    "omega_model_on_detron_data": "d:\\transformertobiology_git\\data\\intermediate_data\\cross_subject_distance_omega_on_detron_omega_140sess_2layers_focalloss_48d2h_noEmbLN_0768b_fn.pkl",
+    "detron_model_on_omega_data": "d:\\transformertobiology_git\\data\\intermediate_data\\cross_subject_distance_detron_on_omega_detron_134sess_2layers_focalloss_48d2h_noEmbLN_0768b_fn.pkl",
+    "detron_model_on_detron_data": "d:\\transformertobiology_git\\data\\intermediate_data\\results_detron_134sess_2layers_focalloss_48d2h_noEmbLN_0768b_fn.pkl"
+  }
+}

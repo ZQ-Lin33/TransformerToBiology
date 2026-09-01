@@ -1,0 +1,61 @@
+{
+  "analysis_unit": "state; each value averages 90 directed focal-human/partner-human comparisons",
+  "categories": {
+    "Human-human": {
+      "mean": 0.34798956445076157,
+      "median": 0.3223328799683289,
+      "std": 0.11246657932540008
+    },
+    "Human-model": {
+      "mean": 0.26657915019563627,
+      "median": 0.23905904280904278,
+      "std": 0.13645087238994905
+    },
+    "Human-random": {
+      "mean": 0.1581393899849911,
+      "median": 0.1338878934867067,
+      "std": 0.10717599686093776
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "Human-human_vs_Human-model",
+      "paired": true,
+      "n_pairs": 100,
+      "n_nonzero_differences": 100,
+      "difference_definition": "Human-human - Human-model",
+      "mean_difference": 0.0814104142551253,
+      "median_difference": 0.08309400476067141,
+      "std_difference": 0.08878651405883342,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired statewise Jaccard similarity",
+      "test_statistic": 429.0,
+      "p_value": 5.731195668507818e-13
+    },
+    {
+      "comparison": "Human-human_vs_Human-random",
+      "paired": true,
+      "n_pairs": 100,
+      "n_nonzero_differences": 100,
+      "difference_definition": "Human-human - Human-random",
+      "mean_difference": 0.1898501744657705,
+      "median_difference": 0.18767402214706133,
+      "std_difference": 0.09373938941173988,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired statewise Jaccard similarity",
+      "test_statistic": 0.0,
+      "p_value": 3.8965598450959084e-18
+    },
+    {
+      "comparison": "Human-model_vs_Human-random",
+      "paired": true,
+      "n_pairs": 100,
+      "n_nonzero_differences": 100,
+      "difference_definition": "Human-model - Human-random",
+      "mean_difference": 0.10843976021064514,
+      "median_difference": 0.1034510691741084,
+      "std_difference": 0.11491671855200704,
+      "test_name": "Wilcoxon signed-rank test, two-sided, paired statewise Jaccard similarity",
+      "test_statistic": 403.0,
+      "p_value": 2.9617306351236364e-13
+    }
+  ]
+}

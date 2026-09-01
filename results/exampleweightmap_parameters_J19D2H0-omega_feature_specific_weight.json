@@ -1,0 +1,58 @@
+{
+  "solver": "feature_specific_weight",
+  "u": {
+    "junction": 19,
+    "direction": 2,
+    "head": 0
+  },
+  "n_positions": 304,
+  "factorization": {
+    "method": "weighted_rank1_svd",
+    "sign_convention": "sum(w) >= 0",
+    "scale_convention": "sqrt(sigma_1) is split equally between w and (a, b)"
+  },
+  "color_range": {
+    "vmin": -1.6159359216690063,
+    "vmax": 8.860759735107422
+  },
+  "a": 0.9240105924930156,
+  "b": 0.29089805831885207,
+  "features": [
+    {
+      "feature_index": 1,
+      "w": 14.360469164742412,
+      "map_w": 13.269225621391316,
+      "map_b": 4.177432596571314
+    },
+    {
+      "feature_index": 2,
+      "w": 19.011899519172466,
+      "map_w": 17.567196539128226,
+      "map_b": 5.530524655080386
+    },
+    {
+      "feature_index": 5,
+      "w": 14.703658321317585,
+      "map_w": 13.586336037295522,
+      "map_b": 4.277265655855117
+    },
+    {
+      "feature_index": 8,
+      "w": -0.8066640004757304,
+      "map_w": -0.7453660810223659,
+      "map_b": -0.2346569914541075
+    },
+    {
+      "feature_index": 10,
+      "w": 1.9865460176431031,
+      "map_w": 1.8355895627770449,
+      "map_b": 0.5778823792934268
+    },
+    {
+      "feature_index": 11,
+      "w": -0.4877438664323381,
+      "map_w": -0.4506804990069789,
+      "map_b": -0.14188374370209664
+    }
+  ]
+}
