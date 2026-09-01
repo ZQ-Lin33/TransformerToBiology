@@ -25,9 +25,10 @@ Running with a GPU is strongly recommended. CPU execution is supported but can b
 
 ## Required Data Layout
 
-`src/main.py` resolves all paths relative to the repository root. To run raw
-analyses, unzip data and checkpoints under `data/` using this
-layout:
+`src/main.py` resolves all paths relative to the repository root. The `data/`
+directory must be located at the repository root, alongside `src/` (not inside
+`src/`). To run raw analyses, unzip data and checkpoints under `data/` using
+this layout:
 
 ```text
 data/

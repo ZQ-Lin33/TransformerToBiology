@@ -7,7 +7,7 @@ This file is organized as four modules:
 4. Plot cells: # In[] cells that call the plot functions.
 """
 
-# In[0] settings: imports, paths, and batch parameters
+# In[1] settings: imports, paths, and batch parameters
 import json
 import os
 import pickle
@@ -136,7 +136,7 @@ def make_config(subject=DEFAULT_SUBJECT, device=DEFAULT_DEVICE,
     )
 
 
-# In[1] analysis module: shared cache helpers
+# In[2] analysis module: shared cache helpers
 VALID_CACHE_MODES = {'cache', 'recompute', 'auto'}
 
 
@@ -260,17 +260,6 @@ def first_matching_board_index(eye_filename, fns_board):
         return None
     return matches[0]
 
-
-
-
-
-
-
-
-
-
-
-
 @dataclass
 class Runtime:
     config: AnalysisConfig
@@ -341,32 +330,6 @@ def get_runtime(config=CONFIG, refresh=False):
     if refresh or RUNTIME is None or RUNTIME.config is not config:
         RUNTIME = prepare_runtime(config)
     return RUNTIME
-
-
-# In[2] analysis module: shared/latent map solvers
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # In[3] analysis module: stage runners
 def analyze_correlations(config=CONFIG, mode=DEFAULT_MODE):
@@ -610,11 +573,6 @@ def analyze_l2_reconpearsoncorr(config=CONFIG, solver_name='feature_specific_wei
         }
 
     return cache_or_recompute(path, mode, compute, f'analyze_l2_reconpearsoncorr(CONFIG, {solver_name!r}, mode="recompute")')
-
-
-
-
-
 
 
 
@@ -901,12 +859,6 @@ def _load_cross_individual_nonempty_distances(model_config, data_subject):
         d_rollout_nonempty = payload['d_rollout_nonempty']
         d_shuf_nonempty = payload['d_shuf_nonempty']
     return d_rollout_nonempty, d_shuf_nonempty, path
-
-
-
-
-
-
 
 
 
